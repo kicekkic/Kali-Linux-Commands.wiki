@@ -1,8 +1,10 @@
 **Introduction:**
 Are you tired of remebering commnads in Kali Linux? Yeah, me too so i created this wiki to save every single command that is useful for Ethical Hacking.
+
 WARNING: I will add new commands as my knowledge about hacking go higher and higher.
 
 **Macchanger:**
+
 You can change `eth0` to what you want, example: `wlan0`
 
 `sudo apt install macchanger` - install Macchanger, useful when you want to update it
