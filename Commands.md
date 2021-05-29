@@ -19,7 +19,7 @@ You can change `eth0` to what you want, example: `wlan0`
 
 `sudo ifconfig eth0 down` - Turn off ethernet interface, it will also disconnect you from internet
 
-sudo ifconfig eth0 up - Turn on ethernet interface, it will allow you to connect with internet
+`sudo ifconfig eth0 up` - Turn on ethernet interface, it will allow you to connect with internet
 
 `sudo macchanger -r eth0` - Get random ip address, you need to use `sudo ifconfig eth0 down` before using that command
 
