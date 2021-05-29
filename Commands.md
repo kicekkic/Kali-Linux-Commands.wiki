@@ -21,5 +21,6 @@ You can change `eth0` to what you want, example: `wlan0`
 
 `sudo ifconfig eth0 up` - Turn on ethernet interface, it will allow you to connect with internet
 
-`sudo macchanger -r eth0` - Get random ip address, you need to use `sudo ifconfig eth0 down` before using that command
+`sudo macchanger -r eth0` - Get dynamic (random) mac address, you need to use `sudo ifconfig eth0 down` before using that command
 
+`sudo ifconfig eth0 hw ether XX:XX:XX:XX:XX:XX` - Get static (specific) mac address, you need to use `sudo ifconfig eth0 down` before using that command. If you want to test that command, use
