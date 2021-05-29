@@ -4,6 +4,7 @@ Are you tired of remebering commnads in Kali Linux? Yeah, me too so i created th
 WARNING: I will add new commands as my knowledge about hacking go higher and higher.
 
 **General Commands:**
+
 `ifconfig` - allows you to see things such as: ip address (`inet`) or mac adrress (`ether`)
 
 `apt get` - allows you to install useful tools
