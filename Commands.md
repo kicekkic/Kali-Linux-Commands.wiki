@@ -5,9 +5,11 @@ WARNING: I will add new commands as my knowledge about hacking go higher and hig
 
 **General Commands:**
 
+`sudo apt-get update` - update Kali Linux
+
 `ifconfig` - allows you to see things such as: ip address (`inet`) or mac adrress (`ether`)
 
-`apt get` - allows you to install useful tools
+`apt get` - allows you to update tools
 
 **Macchanger:**
 
