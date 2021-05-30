@@ -25,6 +25,6 @@ You can change `eth0` to what you want, example: `wlan0`
 
 `sudo ifconfig eth0 hw ether XX:XX:XX:XX:XX:XX` - Get static (specific) mac address, you need to use `sudo ifconfig eth0 down` before using that command. If you want to test that command, use [Random Mac Address Generator.](https://www.browserling.com/tools/random-mac)
 
-`CEWL:`
+**CEWL:**
 
 `cewl [site here] -w [file name].txt` - Generate dictionary (get all words from site, logins and passwords are possible)
