@@ -57,4 +57,6 @@ You can change `eth0` to what you want, example: `wlan0`
 
 `utoreconf -fi` - install autotools, required to start using driftnet
 
-`./configure; make; make install` - Install driftnet
+`./configure; make; make install` - Compile Driftnet, required to start using driftnet
+
+sudo apt install driftnet - Install driftnet
