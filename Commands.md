@@ -40,3 +40,10 @@ You can change `eth0` to what you want, example: `wlan0`
 **CEWL:**
 
 `cewl [site here] -w [file name].txt` - Generate dictionary (get all words from site, logins and passwords are possible)
+
+**KickThemOut:**
+
+`sudo apt-get install nmap` - install nmap, required
+`git clone https://github.com/k4m4/kickthemout.git` - clone kickthemout.git, required
+`sudo -H pip3 install -r requirements.txt` - install requirements.txt, required
+`sudo python3 kickthemout.py` - Activate KickThemOut
