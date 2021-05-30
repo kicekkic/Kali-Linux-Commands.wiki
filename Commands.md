@@ -15,6 +15,8 @@ WARNING: I will add new commands as my knowledge about hacking go higher and hig
 
 `service [service name] status` - See service status
 
+ONLY FOR TOR: `proxychains firefox [site link]` - allows you to change ip for that site
+
 **Macchanger:**
 
 You can change `eth0` to what you want, example: `wlan0`
