@@ -11,6 +11,8 @@ WARNING: I will add new commands as my knowledge about hacking go higher and hig
 
 `sudo apt-get install [tool name]` - allows you to install tools
 
+`service [service name] start` - Start any service
+
 **Macchanger:**
 
 You can change `eth0` to what you want, example: `wlan0`
