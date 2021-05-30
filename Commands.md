@@ -9,7 +9,7 @@ WARNING: I will add new commands as my knowledge about hacking go higher and hig
 
 `ifconfig` - allows you to see things such as: ip address (`inet`) or mac adrress (`ether`)
 
-`apt get` - allows you to update tools
+`sudo apt-get install [tool name]` - allows you to install tools
 
 **Macchanger:**
 
