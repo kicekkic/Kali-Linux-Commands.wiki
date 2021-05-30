@@ -13,6 +13,8 @@ WARNING: I will add new commands as my knowledge about hacking go higher and hig
 
 `service [service name] start` - Start any service
 
+`service [service name] status` - See service status
+
 **Macchanger:**
 
 You can change `eth0` to what you want, example: `wlan0`
