@@ -59,4 +59,10 @@ You can change `eth0` to what you want, example: `wlan0`
 
 `./configure; make; make install` - Compile Driftnet, required to start using driftnet
 
-sudo apt install driftnet - Install driftnet
+`sudo apt install driftnet` - Install driftnet
+
+`sudo driftnet -i eth0` - Open driftnet GUI. You must also run ettercap and choose target to start watching IP
+
+**Ettercap:**
+
+`sudo ettercap -G` - Open Ettercap GUI
