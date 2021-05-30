@@ -45,8 +45,16 @@ You can change `eth0` to what you want, example: `wlan0`
 
 `sudo apt-get install nmap` - install nmap, required
 
-`git clone https://github.com/k4m4/kickthemout.git` - clone kickthemout.git, required
+`git clone https://github.com/k4m4/kickthemout.git` - clone kickthemout.git, required to start using kickthemout
 
-`sudo -H pip3 install -r requirements.txt` - install requirements.txt, required
+`sudo -H pip3 install -r requirements.txt` - install requirements.txt, required to start using kickthemout
 
 `sudo python3 kickthemout.py` - Activate KickThemOut
+
+**Driftnet:**
+
+`sudo apt-get install libpcap-dev libjpeg-dev libpng12-dev giflib-tools` - install libraries needed to start using driftnet
+
+`utoreconf -fi` - install autotools, required to start using driftnet
+
+`./configure; make; make install` - Install driftnet
