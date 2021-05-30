@@ -19,6 +19,8 @@ WARNING: I will add new commands as my knowledge about hacking go higher and hig
 
 ONLY FOR TOR: `proxychains firefox [site link]` - allows you to change ip for that site
 
+`ls` - See files in folder
+
 **Macchanger:**
 
 You can change `eth0` to what you want, example: `wlan0`
